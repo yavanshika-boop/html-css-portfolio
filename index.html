@@ -1,14 +1,241 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Joel George | My Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        /* Navigation bar */
+        header {
+            background-color: #2454ad;
+            color: white;
+            padding: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h3 {
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-size: 12px;
+        }
+
+        /* Main section */
+        .container {
+            padding: 20px;
+        }
+
+        .home {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            min-height: 200px;
+        }
+
+        .home h1 {
+            font-size: 38px;
+            margin-bottom: 5px;
+        }
+
+        .home h2 {
+            color: coral;
+            font-size: 30px;
+            margin-top: 5px;
+        }
+
+        .home p {
+            color: gray;
+            font-size: 12px;
+        }
+
+        /* Profile picture */
+        .profile {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            background-color: #dceaff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 55px;
+            color: #2454ad;
+        }
+
+        /* About section */
+        section {
+            margin-top: 25px;
+        }
+
+        section h2 {
+            font-size: 20px;
+        }
+
+        .about p {
+            font-size: 11px;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        /* Skills section */
+        .skills {
+            display: flex;
+            gap: 12px;
+            padding: 10px;
+        }
+
+        .skill {
+            background-color: #2454ad;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            flex: 1;
+            border-radius: 5px;
+            font-size: 12px;
+        }
+
+        .skill p {
+            margin: 5px;
+            font-size: 10px;
+        }
+
+        /* Projects section */
+        .projects {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .project {
+            background-color: white;
+            width: 70%;
+            height: 100px;
+            text-align: center;
+            padding: 15px;
+            box-shadow: 0 1px 4px #ddd;
+        }
+
+        .project h3 {
+            font-size: 13px;
+        }
+
+        .project p {
+            font-size: 10px;
+            color: gray;
+        }
+
+        /* Contact section */
+        form {
+            background-color: white;
+            width: 300px;
+            margin: auto;
+            padding: 15px;
+            box-shadow: 0 1px 4px #ddd;
+        }
+
+        label {
+            display: block;
+            font-size: 11px;
+            margin-top: 10px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 7px;
+            box-sizing: border-box;
+            border: 1px solid #aaa;
+        }
+
+        textarea {
+            height: 45px;
+        }
+
+        button {
+            width: 100%;
+            background-color: #2454ad;
+            color: white;
+            padding: 10px;
+            border: none;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2454ad;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 20px;
+            font-size: 11px;
+        }
+
+        .top {
+            display: block;
+            width: fit-content;
+            background-color: #2454ad;
+            color: white;
+            padding: 8px;
+            text-decoration: none;
+            margin: 20px 10px 10px auto;
+            font-size: 10px;
+        }
+
+        /* Mobile screen */
+        @media (max-width: 600px) {
+            .home h1 {
+                font-size: 25px;
+            }
+
+            .home h2 {
+                font-size: 20px;
+            }
+
+            .profile {
+                width: 100px;
+                height: 100px;
+                font-size: 30px;
+            }
+
+            nav a {
+                margin-left: 5px;
+                font-size: 9px;
+            }
+
+            .skills {
+                gap: 5px;
+                padding: 0;
+            }
+
+            .skill {
+                padding: 10px 3px;
+            }
+
+            .project {
+                width: 80%;
+            }
+        }
+    </style>
 </head>
-<body>
-    <header class="topbar">
-        <h2>My Portfolio</h2>
+
+<body id="top">
+
+    <!-- Navigation -->
+    <header>
+        <h3>My Portfolio</h3>
+
         <nav>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
@@ -17,79 +244,110 @@
         </nav>
     </header>
 
-    <main>
-        <section class="hero" id="home">
-            <div class="hero-text">
+    <div class="container">
+
+        <!-- Home section -->
+        <div class="home">
+            <div>
                 <h1>Hi, I am</h1>
                 <h2>Full Stack Developer</h2>
-                <p>Building modern web applications with HTML, CSS and JavaScript.</p>
+                <p>Building modern web applications with MERN stack.</p>
             </div>
-            <div class="profile-picture" aria-label="Simple profile illustration">
-                <div class="person">
-                    <div class="hair"></div>
-                    <div class="face"></div>
-                    <div class="neck"></div>
-                    <div class="shirt"></div>
-                    <div class="tie"></div>
-                </div>
-            </div>
-        </section>
 
-        <section class="about section" id="about">
-            <h3>About Me</h3>
+            <div class="profile">
+                AY
+            </div>
+        </div>
+
+        <!-- About section -->
+        <section class="about" id="about">
+            <h2>About Me</h2>
+
             <p>
-                Hello! My name is Avanshika Yadav, and I am currently learning web development.
-                I am a B.Tech CSE student at K.R. Mangalam University. I enjoy learning new
-                things and improving my coding skills. I want to build useful websites and
-                become better at programming. I am still learning, and I try to practise
-                whenever I get time.
+                Hello! My name is Avanshika Yadav.
+                I am a B.Tech Computer Science student at
+                KR Mangalam University. I am currently
+                learning web development and programming.
+                I enjoy learning new things and creating
+                simple projects. My goal is to become a
+                Full Stack Developer.
             </p>
         </section>
 
-        <section class="section" id="skills">
-            <h3>My Skills</h3>
-            <div class="skills-grid">
-                <div class="skill-card"><strong>HTML</strong><span>Beginner</span></div>
-                <div class="skill-card"><strong>CSS</strong><span>Beginner</span></div>
-                <div class="skill-card"><strong>JavaScript</strong><span>Learning</span></div>
-                <div class="skill-card"><strong>Python</strong><span>Beginner</span></div>
+        <!-- Skills section -->
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <div class="skills">
+
+                <div class="skill">
+                    HTML
+                    <p>Beginner</p>
+                </div>
+
+                <div class="skill">
+                    CSS
+                    <p>Beginner</p>
+                </div>
+
+                <div class="skill">
+                    JavaScript
+                    <p>Learning</p>
+                </div>
+
             </div>
         </section>
 
-        <section class="section projects" id="projects">
-            <h3>My Projects</h3>
-            <div class="project-card">
-                <h4>Project 1</h4>
-                <p>A simple website made using HTML and CSS.</p>
-            </div>
-            <div class="project-card">
-                <h4>Project 2</h4>
-                <p>Another small project. More projects will be added soon.</p>
+        <!-- Projects section -->
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="projects">
+
+                <div class="project">
+                    <h3>Project 1</h3>
+                    <p>A simple website using HTML and CSS.</p>
+                </div>
+
+                <div class="project">
+                    <h3>Project 2</h3>
+                    <p>Another beginner level project.</p>
+                </div>
+
             </div>
         </section>
 
-        <section class="section contact" id="contact">
-            <h3>Contact Me</h3>
-            <form id="contactForm">
-                <label for="name">Name:</label>
-                <input type="text" id="name" placeholder="Enter your name" required>
+        <!-- Contact section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
 
-                <label for="email">Email:</label>
-                <input type="email" id="email" placeholder="Enter your email" required>
+            <form>
 
-                <label for="message">Message:</label>
-                <textarea id="message" placeholder="Write your message" rows="3" required></textarea>
+                <label>Name</label>
+                <input type="text" placeholder="Enter your name">
 
-                <button type="submit">Send</button>
-                <p id="formMessage" class="form-message"></p>
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email">
+
+                <label>Message</label>
+                <textarea placeholder="Write your message"></textarea>
+
+                <button type="button"
+                onclick="alert('Thank you!')">
+                    Send
+                </button>
+
             </form>
         </section>
-    </main>
 
-    <footer>© 2026 Joel George. All rights reserved.</footer>
+    </div>
 
-    <button id="topButton" onclick="goToTop()">↑ Back To Top</button>
-    <script src="script.js"></script>
+    <!-- Footer -->
+    <footer>
+        © 2026 Avanshika Yadav. All rights reserved.
+    </footer>
+
+    <a href="#top" class="top">Back to Top</a>
+
 </body>
 </html>
-
