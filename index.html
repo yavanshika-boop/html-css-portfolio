@@ -3,16 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Portfolio</title>
+    <title>Joel George | My Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <!-- Header -->
-    <header>
+    <header class="topbar">
         <h2>My Portfolio</h2>
         <nav>
-            <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
@@ -20,84 +17,79 @@
         </nav>
     </header>
 
-    <!-- Home section -->
-    <section id="home" class="hero">
-        <div class="hero-text">
-            <p class="hello">HELLO, I'M</p>
-            <h1>Avanshika Yadav</h1>
-            <h3 class="changing-text">BTech Computer Science Student</h3>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <h1>Hi, I am</h1>
+                <h2>Full Stack Developer</h2>
+                <p>Building modern web applications with HTML, CSS and JavaScript.</p>
+            </div>
+            <div class="profile-picture" aria-label="Simple profile illustration">
+                <div class="person">
+                    <div class="hair"></div>
+                    <div class="face"></div>
+                    <div class="neck"></div>
+                    <div class="shirt"></div>
+                    <div class="tie"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <h3>About Me</h3>
             <p>
-                I am a beginner who is learning programming and web development.
-                I enjoy learning new things and creating small projects.
+                Hello! My name is Avanshika Yadav, and I am currently learning web development.
+                I am a B.Tech CSE student at K.R. Mangalam University. I enjoy learning new
+                things and improving my coding skills. I want to build useful websites and
+                become better at programming. I am still learning, and I try to practise
+                whenever I get time.
             </p>
-            <a class="button" href="#about">Know More</a>
-        </div>
+        </section>
 
-        <div class="profile-circle">
-            <span>AY</span>
-        </div>
-    </section>
-
-    <!-- About section -->
-    <section id="about" class="section">
-        <h2>About Me</h2>
-        <p>
-            My name is Avanshika Yadav. I am pursuing BTech in Computer Science
-            and Engineering. I am currently learning Python, HTML, CSS and other
-            computer science subjects. I want to improve my skills by practising
-            and working on projects.
-        </p>
-    </section>
-
-    <!-- Skills section -->
-    <section id="skills" class="section light">
-        <h2>My Skills</h2>
-        <p class="small-intro">These are some of the things I am learning.</p>
-        <div class="skill-list">
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">Python</div>
-            <div class="skill">Git & GitHub</div>
-            <div class="skill">Basic JavaScript</div>
-        </div>
-    </section>
-
-    <!-- Projects section -->
-    <section id="projects" class="section">
-        <h2>My Projects</h2>
-        <div class="project-grid">
-            <div class="project-card">
-                <h3>Student Performance Analysis</h3>
-                <p>
-                    A beginner Python project that uses student marks to
-                    understand and display their performance.
-                </p>
-                <p class="tag">Python · Beginner Project</p>
+        <section class="section" id="skills">
+            <h3>My Skills</h3>
+            <div class="skills-grid">
+                <div class="skill-card"><strong>HTML</strong><span>Beginner</span></div>
+                <div class="skill-card"><strong>CSS</strong><span>Beginner</span></div>
+                <div class="skill-card"><strong>JavaScript</strong><span>Learning</span></div>
+                <div class="skill-card"><strong>Python</strong><span>Beginner</span></div>
             </div>
+        </section>
 
+        <section class="section projects" id="projects">
+            <h3>My Projects</h3>
             <div class="project-card">
-                <h3>Personal Portfolio</h3>
-                <p>
-                    This website is my personal portfolio. I made it to practise
-                    HTML and CSS and share a little about myself.
-                </p>
-                <p class="tag">HTML · CSS</p>
+                <h4>Project 1</h4>
+                <p>A simple website made using HTML and CSS.</p>
             </div>
-        </div>
-    </section>
+            <div class="project-card">
+                <h4>Project 2</h4>
+                <p>Another small project. More projects will be added soon.</p>
+            </div>
+        </section>
 
-    <!-- Contact section -->
-    <section id="contact" class="section light">
-        <h2>Contact Me</h2>
-        <p>If you want to connect with me, you can use the link below.</p>
-        <a class="button" href="mailto:your-email@example.com">Send Email</a>
-        <p class="note">Replace this email address with your own email.</p>
-    </section>
+        <section class="section contact" id="contact">
+            <h3>Contact Me</h3>
+            <form id="contactForm">
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
 
-    <!-- Footer -->
-    <footer>
-        <p>Made by Avanshika Yadav | My Personal Portfolio</p>
-    </footer>
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
 
+                <label for="message">Message:</label>
+                <textarea id="message" placeholder="Write your message" rows="3" required></textarea>
+
+                <button type="submit">Send</button>
+                <p id="formMessage" class="form-message"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>© 2026 Joel George. All rights reserved.</footer>
+
+    <button id="topButton" onclick="goToTop()">↑ Back To Top</button>
+    <script src="script.js"></script>
 </body>
 </html>
+
